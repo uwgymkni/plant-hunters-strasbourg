@@ -5,7 +5,7 @@
    Bei Änderungen an der App: CACHE_NAME-Version hochzählen!
    ============================================================ */
 
-const CACHE_NAME = "plant-hunters-v1";
+const CACHE_NAME = "plant-hunters-v2";
 
 const ASSETS = [
   "./",
